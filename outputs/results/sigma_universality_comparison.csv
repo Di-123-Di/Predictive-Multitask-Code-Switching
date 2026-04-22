@@ -1,0 +1,7 @@
+model_id,display_name,sigma_universality
+xlmr_auto,XLM-R AutoLoss,0.03343631118892322
+infoxlm_fixed,InfoXLM FixedWeight,0.03381276011756783
+infoxlm_auto,InfoXLM AutoLoss,0.034013958964774625
+xlmr_fixed,XLM-R FixedWeight,0.03520029225845974
+mbert_auto,mBERT AutoLoss,0.04066951890660478
+mbert_fixed,mBERT FixedWeight,0.043100562656406397

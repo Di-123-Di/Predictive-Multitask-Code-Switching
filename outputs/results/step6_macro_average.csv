@@ -1,0 +1,7 @@
+model,macro_ant_f1,macro_dur_acc,macro_combined,min_combined,max_combined
+XLM-R AutoLoss,0.6261,0.6765,0.6513,0.6039,0.7214
+InfoXLM AutoLoss,0.6228,0.6772,0.65,0.6004,0.7217
+mBERT AutoLoss,0.6237,0.672,0.6479,0.5899,0.7449
+XLM-R FixedWeight,0.6031,0.6748,0.639,0.5902,0.713
+InfoXLM FixedWeight,0.5948,0.6729,0.6339,0.591,0.7117
+mBERT FixedWeight,0.598,0.6666,0.6323,0.5817,0.7379

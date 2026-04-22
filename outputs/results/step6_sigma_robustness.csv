@@ -1,0 +1,7 @@
+model,σ(combined),σ(ant_f1),σ(dur_acc),rank_by_combined,rank_by_f1
+XLM-R AutoLoss,0.0334,0.034,0.0449,1,1
+InfoXLM FixedWeight,0.0338,0.0344,0.0454,2,2
+InfoXLM AutoLoss,0.034,0.0351,0.0447,3,4
+XLM-R FixedWeight,0.0352,0.035,0.0453,4,3
+mBERT AutoLoss,0.0407,0.0393,0.0481,5,5
+mBERT FixedWeight,0.0431,0.0417,0.0505,6,6

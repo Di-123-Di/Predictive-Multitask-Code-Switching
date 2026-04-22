@@ -1,0 +1,7 @@
+model_id,display_name,ant_f1_mean,ant_f1_lo95,ant_f1_hi95,dur_acc_mean,dur_acc_lo95,dur_acc_hi95,sigma_univ_mean,sigma_univ_lo95,sigma_univ_hi95
+xlmr_auto,XLM-R AutoLoss,0.6279,0.6246,0.6311,0.6744,0.6704,0.6785,0.0339,0.0312,0.0367
+infoxlm_fixed,InfoXLM FixedWeight,0.5985,0.5955,0.6018,0.6706,0.6667,0.6745,0.0343,0.0316,0.0369
+infoxlm_auto,InfoXLM AutoLoss,0.6247,0.6216,0.6279,0.6751,0.6712,0.6788,0.0344,0.0318,0.0371
+xlmr_fixed,XLM-R FixedWeight,0.6049,0.6015,0.6082,0.6729,0.6688,0.6769,0.0356,0.0332,0.0384
+mbert_auto,mBERT AutoLoss,0.6247,0.6216,0.6277,0.6699,0.6655,0.6739,0.041,0.0383,0.044
+mbert_fixed,mBERT FixedWeight,0.5992,0.5959,0.6026,0.664,0.6596,0.6682,0.0434,0.0405,0.0463

@@ -1,0 +1,43 @@
+category,team,row_pos,word_idx,n_words,switch_word
+Success,Arabic,27,4,14,فيلم
+Success,Cantonese,41,11,28,學
+Success,Chinese,11,8,14,骚扰电话
+Success,French,15,10,25,été.
+Success,German,85,7,18,sammeln.
+Success,Hindi,5,11,26,थीं।
+Success,Italian,182,8,15,"recente,"
+Success,Japanese,25,12,17,よ
+Success,Korean,0,7,17,들었다.
+Success,Malay,8,3,28,Manufacturing
+Success,Philippines,4,7,21,sa
+Success,Russian,18,9,17,и
+Success,Spanish,6,3,25,AP
+Success,Vietnamese,64,12,25,lai.
+False Alarm,Arabic,27,5,14,Anyone
+False Alarm,Cantonese,41,9,28,好多
+False Alarm,Chinese,11,7,14,的
+False Alarm,French,15,7,25,de
+False Alarm,German,100,6,18,E-Examen
+False Alarm,Hindi,5,10,26,बताती
+False Alarm,Italian,182,6,15,tecnologia
+False Alarm,Japanese,25,5,17,そう
+False Alarm,Korean,0,2,17,여름에
+False Alarm,Malay,8,2,28,Semiconductor
+False Alarm,Philippines,4,2,21,mga
+False Alarm,Russian,18,5,17,"существо,"
+False Alarm,Spanish,6,2,25,del
+False Alarm,Vietnamese,64,6,25,nhất
+Missed Switch,Arabic,67,4,12,الغيبوبة،
+Missed Switch,Cantonese,86,2,18,喺
+Missed Switch,Chinese,310,3,10,居民区
+Missed Switch,French,127,3,18,probablement
+Missed Switch,German,100,16,18,things
+Missed Switch,Hindi,5,3,26,में
+Missed Switch,Italian,226,9,18,piloti.
+Missed Switch,Japanese,949,12,16,バッテリー
+Missed Switch,Korean,218,9,12,중요한
+Missed Switch,Malay,174,8,21,muda
+Missed Switch,Philippines,4,15,21,World
+Missed Switch,Russian,18,11,17,say
+Missed Switch,Spanish,6,16,25,"State,"
+Missed Switch,Vietnamese,253,4,26,về
