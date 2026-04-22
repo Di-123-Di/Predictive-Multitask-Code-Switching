@@ -1,0 +1,36 @@
+{
+  "model": "xlmr_fixed",
+  "anticipatory_f1": 0.6048806725833421,
+  "duration_accuracy": 0.6730883082387955,
+  "combined_score": 0.6389844904110689,
+  "sigma_universality": 0.03520029225845974,
+  "per_bin_accuracy": {
+    "short": 0.8070387460631363,
+    "medium": 0.2790632252619734,
+    "long": 0.7658306313179477
+  },
+  "random_baseline": {
+    "short": 0.4369169720146567,
+    "medium": 0.2275149207161944,
+    "long": 0.33556810726914893
+  },
+  "confusion_matrix": [
+    [
+      22037,
+      2123,
+      3146
+    ],
+    [
+      5347,
+      3968,
+      4904
+    ],
+    [
+      2885,
+      2026,
+      16061
+    ]
+  ],
+  "raw_json_path": "/content/drive/MyDrive/cs6140/eval_outputs/xlmr_fixed_raw_predictions.json",
+  "team_csv_path": "/content/drive/MyDrive/cs6140/eval_outputs/xlmr_fixed_team_report.csv"
+}
