@@ -1,0 +1,36 @@
+{
+  "model": "mbert_fixed",
+  "anticipatory_f1": 0.5992009880380139,
+  "duration_accuracy": 0.6641761195462618,
+  "combined_score": 0.6316885537921378,
+  "sigma_universality": 0.043100562656406397,
+  "per_bin_accuracy": {
+    "short": 0.7868468270533524,
+    "medium": 0.28858730047113423,
+    "long": 0.759118867114862
+  },
+  "random_baseline": {
+    "short": 0.4369230276946707,
+    "medium": 0.22752507879621778,
+    "long": 0.3355518935091116
+  },
+  "confusion_matrix": [
+    [
+      21488,
+      2402,
+      3419
+    ],
+    [
+      5207,
+      4104,
+      4910
+    ],
+    [
+      2867,
+      2185,
+      15921
+    ]
+  ],
+  "raw_json_path": "/content/drive/MyDrive/cs6140/eval_outputs/mbert_fixed_raw_predictions.json",
+  "team_csv_path": "/content/drive/MyDrive/cs6140/eval_outputs/mbert_fixed_team_report.csv"
+}
