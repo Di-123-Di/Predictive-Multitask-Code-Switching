@@ -1,0 +1,36 @@
+{
+  "model": "infoxlm_fixed",
+  "anticipatory_f1": 0.5984712599209838,
+  "duration_accuracy": 0.6707681968734499,
+  "combined_score": 0.6346197283972168,
+  "sigma_universality": 0.03381276011756783,
+  "per_bin_accuracy": {
+    "short": 0.8148758514612173,
+    "medium": 0.2682326464589634,
+    "long": 0.7560556933053595
+  },
+  "random_baseline": {
+    "short": 0.4369169720146567,
+    "medium": 0.2275149207161944,
+    "long": 0.33556810726914893
+  },
+  "confusion_matrix": [
+    [
+      22251,
+      2029,
+      3026
+    ],
+    [
+      5607,
+      3814,
+      4798
+    ],
+    [
+      3051,
+      2065,
+      15856
+    ]
+  ],
+  "raw_json_path": "/content/drive/MyDrive/cs6140/eval_outputs/infoxlm_fixed_raw_predictions.json",
+  "team_csv_path": "/content/drive/MyDrive/cs6140/eval_outputs/infoxlm_fixed_team_report.csv"
+}
